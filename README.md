@@ -6,7 +6,6 @@
 I build fast, production-grade web apps: frontend architecture, performance, and the backend that supports it.
 
 - 🏗️ Led frontend architecture across **4 production apps** (React, Next.js, Vue.js, Tailwind CSS)
-- ⚡ Raised Lighthouse performance on a legacy codebase **from 20 into the 50s**, and a new build scores **70+**
 - 🧩 Ship features end to end, from Python APIs on **AWS Lambda + PostgreSQL** to the React UI
 - 🚀 Own CI/CD on **AWS Amplify**, deploying to production weekly
 - 🤖 Use **Cursor, Claude Code and Copilot** daily, with strict review before merge
